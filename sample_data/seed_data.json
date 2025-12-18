@@ -1,0 +1,27 @@
+{
+  "users": [
+    {
+      "name": "Demo User",
+      "email": "demo@example.com",
+      "password": "demo"
+    }
+  ],
+  "diary": [
+    {
+      "user_email": "demo@example.com",
+      "timestamp": "2025-11-30T09:00:00Z",
+      "text": "Felt good today, walked 8000 steps.",
+      "tags": [
+        "activity"
+      ]
+    },
+    {
+      "user_email": "demo@example.com",
+      "timestamp": "2025-11-29T22:00:00Z",
+      "text": "Poor sleep, woke up 3 times.",
+      "tags": [
+        "sleep"
+      ]
+    }
+  ]
+}

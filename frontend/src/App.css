@@ -1,0 +1,38 @@
+:root {
+    --primary-color: #4CAF50;
+    --secondary-color: #81C784;
+    --background-color: #F1F8E9;
+    --text-color: #333;
+    --light-gray: #f4f4f4;
+    --white: #fff;
+    --shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    scroll-behavior: smooth;
+}
+
+
+/** import fonts and specify font name to use in styles **/
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap');
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Lato', sans-serif;
+    /* margin-bottom: 1rem; */
+}
+a {
+    color: var(--primary-color);
+    text-decoration: none;
+}
+a:hover {
+    text-decoration: underline;
+}
