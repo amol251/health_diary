@@ -15,7 +15,20 @@ Prerequisites:
 - MongoDB running locally (or change MONGO_URI)
 - Optional: GPU + vLLM/Falcon for local LLM; otherwise configure OpenAI API key in env
 
-1. Backend
+1. **Clone the Repository**
+
+```bash
+git clone https://github.com/amol251/health_diary.git
+cd health_diary_starter
+```
+
+2. **Environment Variables**
+
+- Copy `.env.example` to `.env` in the `backend` folder.
+- Update values as needed (MongoDB URI, JWT secret, etc.).
+
+
+2. Backend
 ```bash
 cd backend
 npm install
@@ -23,7 +36,7 @@ npm install
 npm run dev
 ```
 
-2. AI service
+3. AI service
 ```bash
 cd ai-service
 python -m venv .venv
@@ -33,17 +46,11 @@ pip install -r requirements.txt
 uvicorn app.main:app --reload --port 8001
 ```
 
-3. Frontend
+4. Frontend
 ```bash
 cd frontend
 npm install
 npm start
-```
-
-4. Seed sample data (optional)
-```bash
-cd sample_data
-python seed_mongo.py
 ```
 
 ---
