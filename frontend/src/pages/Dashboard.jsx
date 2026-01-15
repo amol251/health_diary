@@ -31,7 +31,7 @@ ChartJS.register(
 
 const Dashboard = () => {
   const [chartData, setChartData] = useState(null);
-  const [summary, setSummary] = useState(null);
+  const [summary, setSummary] = useState("Health Summary It's wonderful to see your commitment to your well-being! You've been consistently achieving a healthy 7 hours of sleep, which is excellent for recovery and overall health. Your hydration levels are also impressive, with one day showing an outstanding 4 liters of water intake. While you had a remarkably active day with over 10,000 steps, there was also a day with significantly less movement. Your heart rate appears stable and healthy across your entries. ### Preventive Insights * **Boost Daily Movement Consistency:** You clearly have the capacity for great activity, as shown by your 10,000+ step day! To maintain consistent energy and cardiovascular health, try to incorporate more movement into your less active days. Even short, brisk walks or active breaks can make a big difference in reaching a more consistent daily step goal.");
   const [loading, setLoading] = useState(true);
   const [visibleMetrics, setVisibleMetrics] = useState(
     chartData?.datasets.map((d) => d.label)
@@ -74,7 +74,7 @@ const Dashboard = () => {
   const handleNewEntry = () => {
     setShowModal(false);
     fetchData();
-    fetchSummary();
+    // fetchSummary();
   };
 
   const renderCharts = () => {
@@ -202,7 +202,7 @@ const Dashboard = () => {
           </Card>
 
           {/* INSIGHTS */}
-          <Row className="g-4">
+          <Row className="g-4 mb-4">
             <Col>
               <Card className="shadow-sm">
                 <Card.Body>
@@ -256,11 +256,18 @@ const Dashboard = () => {
       </Modal>
       {loading && <p>Loading chart...</p>}
       <div className="charts-grid">{chartData && renderCharts()}</div>
-
-      {/* <div className="summary-section">
-        <h3>Your Personalized Summary</h3>
-        {summary ? <p>{summary}</p> : <p>Loading summary...</p>}
-      </div> */}
+       <div className='container'>
+        <Row className="g-4 mb-4">
+            <Col>
+              <Card className="shadow-sm">
+                <Card.Body>
+                  <Card.Title className="fw-bold mb-3">Your Personalized Summary</Card.Title>
+                  {summary ? <p>{summary}</p> : <p>Loading summary...</p>}
+                </Card.Body>
+              </Card>
+            </Col>
+        </Row>
+       </div>
     </div>
   );
 }
